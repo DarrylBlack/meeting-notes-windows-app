@@ -177,7 +177,7 @@ The app runs on almost anything, but the experience varies a lot.
 - 💡 **Suggest** ideas with the `enhancement` label
 - 📣 **Share** it with someone who needs it
 
-*meeting-notes-windows-app · Updated 2026-12-04 · Shared under the MIT License*
+*meeting-notes-windows-app · Updated 2026-12-05 · Shared under the MIT License*
 
 
-Updated 2026-12-04.
+Updated 2026-12-05.
